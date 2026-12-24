@@ -8,7 +8,7 @@ public class CartService {
 
     // ----- total -----
     double calculateTotal(double sum) {
-        return sum;
+        return Math.max(sum - 500, 0);
     }
 
     // ----- remove -----
