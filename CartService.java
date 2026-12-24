@@ -11,4 +11,5 @@ public class CartService {
     }
 
     // ----- remove -----
+    void removeItem(String item) { items.remove(item); }
 }
