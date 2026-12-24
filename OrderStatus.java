@@ -1,3 +1,3 @@
 public enum OrderStatus {
-    NEW
+    NEW, SHIPPED
 }
