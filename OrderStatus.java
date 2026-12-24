@@ -1,3 +1,4 @@
+// order: NEW -> PAID -> SHIPPED
 public enum OrderStatus {
-    NEW, PAID
+    NEW, PAID, SHIPPED
 }
