@@ -8,7 +8,7 @@ public class CartService {
 
     // ----- total -----
     double calculateTotal(double sum) {
-        return sum;
+        return sum * 0.90;
     }
 
     // ----- remove -----
