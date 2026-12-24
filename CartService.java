@@ -4,6 +4,7 @@ public class CartService {
     List<String> items = new ArrayList<>();
 
     // add
+    void addItem(String item) { items.add(item); }
 
     // ----- total -----
     double calculateTotal(double sum) {
