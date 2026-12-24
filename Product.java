@@ -1,8 +1,8 @@
 public class Product {
     String name;
-    double price;
+    java.math.BigDecimal price;
 
-    Product(String name, double price) {
+    Product(String name, java.math.BigDecimal price) {
         this.name = name;
         this.price = price;
     }
