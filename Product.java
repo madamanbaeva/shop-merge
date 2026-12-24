@@ -8,4 +8,5 @@ public class Product {
     }
 
     // info
+    String currencyCode = "KZT";
 }
